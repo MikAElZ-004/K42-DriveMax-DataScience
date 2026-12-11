@@ -1,0 +1,2 @@
+source_file,raw_loaded_rows,cleaned_descriptive_rows,disputed_rows_excluded_from_modeling,modeling_rows,training_rows,test_rows,train_only_sales_threshold_millions,train_test_title_overlap,random_seed,group_cv_folds,logistic_cv_f1,random_forest_cv_f1
+Video_Games_Sales_as_at_22_Dec_2016.csv,16719,6893,2,6891,5499,1392,0.76,0,42,5,0.606532,0.631789

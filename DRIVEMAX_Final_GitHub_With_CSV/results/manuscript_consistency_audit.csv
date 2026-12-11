@@ -1,0 +1,9 @@
+Verification,Matches manuscript
+Raw dataset identity,True
+Sample sizes and split,True
+Training cutoff and title separation,True
+Pairwise comparison counts,True
+Grouped CV F1,True
+Selected settings,True
+Reserved-test metrics,True
+Confusion matrices,True

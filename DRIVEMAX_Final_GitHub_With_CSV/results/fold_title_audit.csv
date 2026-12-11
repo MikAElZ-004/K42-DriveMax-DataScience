@@ -1,0 +1,6 @@
+fold,train_rows,validation_rows,train_titles,validation_titles,train_high,validation_high,overlap
+1,4399,1100,2833,708,1099,283,0
+2,4399,1100,2833,708,1109,273,0
+3,4399,1100,2833,708,1116,266,0
+4,4399,1100,2832,709,1083,299,0
+5,4400,1099,2833,708,1121,261,0

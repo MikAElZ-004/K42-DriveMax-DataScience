@@ -1,0 +1,4 @@
+model,TN,FP,FN,TP
+Majority-Class Baseline,1069,0,323,0
+Tuned Logistic Regression,788,281,77,246
+Tuned Random Forest,903,166,112,211

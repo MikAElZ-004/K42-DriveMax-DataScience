@@ -1,0 +1,3 @@
+model,best_params,grouped_cv_f1
+Logistic Regression,{'model__C': 1.0},0.6065317184862664
+Random Forest,"{'model__max_features': 'sqrt', 'model__min_samples_leaf': 2, 'model__n_estimators': 200}",0.6317888680576604
